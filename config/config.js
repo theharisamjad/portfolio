@@ -110,6 +110,34 @@ export const projects = {
       ],
     },
     {
+      title: "Reshopi Mobile App",
+      description:
+        "An e-commerce app that allows users to buy and sell products online with a secure and transparent payment system.",
+      tags: [
+        "React Native",
+        "Expo",
+        "Typescript",
+        "Redux",
+        "Firebase",
+        "Android Studio",
+        "Xcode",
+        "Github",
+        "Cursor AI",
+      ],
+      icons: [
+        {
+          icon: faAppStore,
+          link: "https://apps.apple.com/us/app/reshopi/id6747843639?",
+          toolTipText: "App Store",
+        },
+        {
+          icon: faGooglePlay,
+          link: "https://play.google.com/store/apps/details?id=com.reshopi.reshopimkt",
+          toolTipText: "Google Play Store",
+        },
+      ],
+    },
+    {
       title: "Fasset Mobile App",
       description:
         "A fintech app that focuses on digital asset investment and tokenized real-world assets, giving opportunity for users to invest in stocks and cryptocurrencies.",
