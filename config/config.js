@@ -2,300 +2,320 @@ import profile from "./profile.png";
 import og_image from "./og_image_haris.png";
 import google_seo_image from "./seo_thumbnail_haris.png";
 import twitter_image from "./twitter_image_haris.png";
-import {
-  faAppStore,
-  faGithub,
-  faGooglePlay,
-} from "@fortawesome/free-brands-svg-icons";
-import { faCloudSunRain } from "@fortawesome/free-solid-svg-icons";
 
-export const navigation = {
-  name: "Haris",
-  links: [
-    {
-      title: "About",
-      link: "#about",
-    },
-    {
-      title: "Projects",
-      link: "#projects",
-    },
-    {
-      title: "Contact",
-      link: "#contact",
-    },
-    {
-      title: "Links",
-      link: "/links",
-    },
-  ],
-};
-export const intro = {
-  title: "Hey, I'm Haris",
-  description:
-    "A Senior Software Engineer with over eight years of experience in fintech, ecommerce and real estate. I specialize in building mobile applications using React Native, Expo, and Xamarin/.NET MAUI, focusing on creating intuitive and scalable solutions. I aim to deliver high-performance applications and improve user experiences.",
-  image: profile.src,
-  buttons: [
-    {
-      title: "Contact Me",
-      link: "#contact",
-      isPrimary: true,
-    },
-    {
-      title: "View Resume",
-      link: "https://docs.google.com/document/d/1vpr6HTMBLcIuFqF2PzaKUOWN_jIo-WIEJA7SM6fETQo/edit?usp=sharing",
-      isPrimary: false,
-    },
-  ],
+export const person = {
+  name: "Haris Amjad",
+  copyrightYear: new Date().getFullYear(),
+  location: "Islamabad, open to remote and contract work",
+  email: "info@theharisamjad.com",
+  phone: "+92 333 6610199",
+  phoneHref: "tel:+923336610199",
+  resume:
+    "https://docs.google.com/document/d/1vpr6HTMBLcIuFqF2PzaKUOWN_jIo-WIEJA7SM6fETQo/edit?usp=sharing",
+  linkedin: "https://www.linkedin.com/in/theharisamjad/",
+  github: "https://github.com/theharisamjad",
+  photo: profile,
 };
 
-export const about = {
-  title: "Who I am",
-  description: [
-    "I'm a software engineer who started his career in 2018 as junior application developer, after spending several years in the industry, I now specialize in cross-platform mobile development with Meta's React Native, i love to create user-centric applications that are picture perfect and easy to use.",
-    "The tech industry is ever-evolving and I love being able to grow with it, while continually solidifying the fundamentals. Personally i like to build side projects that I opensource from a place of empathy - for future developers, and users..",
-    "When I’m not programming, I focus on my hobbies which are: playing football, video games, meeting people and growing my network.",
-  ],
+export const hero = {
+  lines: ["I build mobile apps", "and the backends", "behind them."],
+  lead: "Senior full-stack engineer. React Native first, with Node.js, NestJS and PostgreSQL underneath. 8+ years shipping for teams in Pakistan, the UAE, Nigeria, Chile and the US.",
 };
 
-export const work = {
-  title: "What I do",
-  cards: [
-    {
-      title: "Mobile App Development",
-      description:
-        "I create pixel perfect iOS and Andriod apps using React Native/Expo or Xamarin/.NET MAUI.",
-      icons: null,
-    },
-    {
-      title: "Training & Mentorship",
-      description:
-        "I assist people in learning programming and troubleshooting bugs encountered during mobile development.",
-      icons: null,
-    },
-  ],
+export const workIntro = {
+  title:
+    "Seven products I built, from a Dubai trading app to a restaurant POS running in Islamabad.",
+  hint: "Tap an icon to see what I did and what changed.",
 };
 
-export const projects = {
-  title: "Projects",
-  cards: [
-    {
-      title: "ECM Mobile App",
-      description:
-        "A document scanning application built using React Native/Expo. The primary objective was to develop an application that enables users to scan and digitize physical documents directly into their secure ECM Central portal.",
-      tags: [
-        "React Native",
-        "Expo",
-        "Typescript",
-        "Redux",
-        "Stripe",
-        "Apple Pay",
-        "VSCode",
-        "Android Studio",
-        "Xcode",
-        "Github",
-        "Cursor AI",
-      ],
-      icons: [
-        {
-          icon: faAppStore,
-          link: "https://apps.apple.com/us/app/ecm-central/id6746174660?platform=iphone",
-          toolTipText: "App Store",
-        },
-        {
-          icon: faGooglePlay,
-          link: "https://play.google.com/store/apps/details?id=com.ecmcentral.ecmmobile&hl=en",
-          toolTipText: "Google Play Store",
-        },
-      ],
-    },
-    {
-      title: "Reshopi Mobile App",
-      description:
-        "An e-commerce app that allows users to buy and sell products online with a secure and transparent payment system.",
-      tags: [
-        "React Native",
-        "Expo",
-        "Typescript",
-        "Redux",
-        "Firebase",
-        "Android Studio",
-        "Xcode",
-        "Github",
-        "Cursor AI",
-      ],
-      icons: [
-        {
-          icon: faAppStore,
-          link: "https://apps.apple.com/us/app/reshopi/id6747843639?",
-          toolTipText: "App Store",
-        },
-        {
-          icon: faGooglePlay,
-          link: "https://play.google.com/store/apps/details?id=com.reshopi.reshopimkt",
-          toolTipText: "Google Play Store",
-        },
-      ],
-    },
-    {
-      title: "Fasset Mobile App",
-      description:
-        "A fintech app that focuses on digital asset investment and tokenized real-world assets, giving opportunity for users to invest in stocks and cryptocurrencies.",
-      tags: ["Javascript", "React Native", "Redux", "Jest"],
-      icons: [
-        {
-          icon: faAppStore,
-          link: "https://apps.apple.com/us/app/fasset-buy-digital-assets/id1599893605",
-          toolTipText: "App Store",
-        },
-        {
-          icon: faGooglePlay,
-          link: "https://play.google.com/store/apps/details?id=com.fasset.cashapp",
-          toolTipText: "Google Play Store",
-        },
-      ],
-    },
-    {
-      title: "Graana.com Mobile App",
-      description:
-        "A real estate app that helps users to buy/rent or sell their properties online within a few clicks in secured and transparent manner.",
-      tags: ["TypeScript", "React Native", "Redux", "React-native-maps"],
-      icons: [
-        {
-          icon: faAppStore,
-          link: "https://apps.apple.com/pk/app/graana-real-estate-portal/id1438849353",
-          toolTipText: "App Store",
-        },
-        {
-          icon: faGooglePlay,
-          link: "https://play.google.com/store/apps/details?id=com.graanaapp&hl=en&pli=1",
-          toolTipText: "Google Play Store",
-        },
-      ],
-    },
-    {
-      title: "WorksApp",
-      description:
-        "A real estate lead management app that streamlines property transactions with lead tracking, client management, deal monitoring, and management of day-to-day tasks.",
-      tags: ["JavaScript", "React Native", "React-navigation", "Axios"],
-      icons: [
-        {
-          icon: faAppStore,
-          link: "https://apps.apple.com/app/worksapp-graana/id6499518397",
-          toolTipText: "App Store",
-        },
-        {
-          icon: faGooglePlay,
-          link: "https://play.google.com/store/apps/details?id=com.graana.worksapp&hl=en",
-          toolTipText: "Google Play Store",
-        },
-      ],
-    },
-
-    {
-      title: "Weather World",
-      description:
-        "A simple mobile application that fetches weather data dynamically by city search in real time and shows weather forecast for next 3 days.",
-      tags: [
-        "TypeScript",
-        "Expo",
-        "Redux/toolkit",
-        "React-native-paper",
-        "Eas",
-      ],
-      icons: [
-        {
-          icon: faCloudSunRain,
-          link: "https://appetize.io/app/b_54wt3owegydw4jszwrdx5up22i",
-          toolTipText: "Demo",
-        },
-        {
-          icon: faGithub,
-          link: "https://github.com/theharisamjad/WeatherWorld",
-          toolTipText: "Github",
-        },
-      ],
-    },
-  ],
-};
-
-export const skills = [
-  "JavaScript",
-  "TypeScript",
-  "C#",
-  "Java",
-  "Swift",
-  "HTML",
-  "CSS",
-  "React",
-  "React Native",
-  "Redux",
-  "Zustand",
-  "Expo",
-  "Firebase",
-  "Xamarin",
-  ".NET MAUI",
-  "Android",
-  "iOS",
-  "SQL",
-  "MongoDB",
-  "Realm",
-  "SQLite",
-  "Node JS",
-  "Express JS",
-  "Github",
-  "Figma",
-  "Jira",
-  "Xcode",
-  "Android Studio",
-  "EAS",
+/*
+ * The seven products, in the order they appear on the phone and in the table.
+ * `notification` is the best result: shown in the phone banner and the table.
+ * To use a real app icon, add `icon: "/icons/<file>.png"`; otherwise a
+ * letter tile in `color` is drawn.
+ */
+export const products = [
+  {
+    id: "samu",
+    name: "SAMU",
+    letter: "S",
+    color: "#04FB31",
+    ink: "#000501",
+    icon: "/icons/samu.svg",
+    role: "Senior Software Engineer",
+    where: "Nigeria, remote",
+    when: "Dec 2025 to Oct 2026",
+    description:
+      "A delivery app in Abuja for food, groceries, pharmacy items and parcels from places nearby.",
+    notification: "Upgraded to React Native 0.84 and the New Architecture",
+    results: [
+      "Led a 4-phase upgrade from React Native 0.72 to 0.84, ending on the New Architecture",
+      "Moved storage from AsyncStorage to MMKV for about 10x faster reads and writes",
+      "Removed Android ANR crashes from startup",
+      "Built live order tracking, Paystack payments and wallet checkout",
+    ],
+    stack: [
+      "React Native",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "MMKV",
+      "Sentry",
+      "Crashlytics",
+    ],
+    links: [
+      {
+        title: "App Store",
+        href: "https://apps.apple.com/app/id6502410038",
+      },
+      {
+        title: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.samuapp",
+      },
+      { title: "Website", href: "https://samuapp.com" },
+    ],
+  },
+  {
+    id: "outpost",
+    name: "Outpost POS",
+    letter: "O",
+    color: "#EC3013",
+    icon: "/icons/outpost.svg",
+    role: "Sole engineer",
+    where: "Islamabad",
+    when: "Jul 2026 to now",
+    description:
+      "Restaurant management software: orders, kitchen, stock, staff and tax bills in one Android app.",
+    notification: "Live at Chicon restaurant",
+    results: [
+      "Offline-first tablet POS that syncs on reconnect",
+      "Receipts and kitchen tickets on thermal printers, with every bill sent to PRA or FBR",
+      "Stock deducted by recipe on every sale, safe under concurrent orders",
+      "Staff attendance synced from ZKTeco biometric terminals",
+    ],
+    stack: [
+      "NestJS",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Supabase",
+      "React Native",
+      "SQLite",
+      "React",
+      "Vite",
+    ],
+    // TODO: add the Google Play link once it's public.
+    links: [{ title: "Website", href: "https://theoutpostcloud.com" }],
+  },
+  {
+    id: "fasset",
+    name: "Fasset",
+    letter: "F",
+    color: "#5CC98F",
+    ink: "#17181C",
+    icon: "/icons/fasset.png",
+    role: "Senior Software Engineer, React Native",
+    where: "Dubai",
+    when: "Mar to Nov 2024",
+    description:
+      "A trading app for digital assets and tokenized real-world assets.",
+    notification: "Retention up 20% after the redesign",
+    results: [
+      "1,000+ transactions a day at 95% uptime",
+      "Retention up 20% and downloads up 15% after the redesign",
+      "Onboarding task completion up 30%",
+      "App performance up 35%, with 50+ Jest tests",
+    ],
+    stack: ["React Native", "Redux", "Jest"],
+    links: [
+      {
+        title: "App Store",
+        href: "https://apps.apple.com/us/app/fasset-buy-digital-assets/id1599893605",
+      },
+      {
+        title: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.fasset.cashapp",
+      },
+    ],
+  },
+  {
+    id: "reshopi",
+    name: "Reshopi",
+    letter: "R",
+    color: "#5B5CF0",
+    icon: "/icons/reshopi.jpg",
+    role: "Frontend Software Engineer, freelance",
+    where: "Chile, remote",
+    when: "Apr to Dec 2025",
+    description: "A marketplace app for buying and selling products in Chile.",
+    notification: "Launched in Chile on both stores",
+    results: [
+      "Released on the App Store and Google Play in Chile",
+      "Location-based product discovery with dynamic shipping costs",
+      "Web app deployed on S3 and CloudFront",
+    ],
+    stack: ["React Native", "React", "AWS S3", "CloudFront"],
+    // The store listings were taken down (both 404 as of Dec 2026).
+    links: [],
+  },
+  {
+    id: "ecm",
+    name: "ECM Central",
+    letter: "E",
+    color: "#22325E",
+    icon: "/icons/ecm.png",
+    role: "Lead Software Engineer, freelance",
+    where: "US, remote",
+    when: "Mar to Sep 2025",
+    description:
+      "A document scanning app that sends paper documents straight into a secure ECM Central portal.",
+    notification: "From idea to both app stores",
+    results: [
+      "Took it from idea to App Store and Google Play release",
+      "Sign-in with biometrics or OTP, and payment with Stripe or Apple Pay",
+      "English and Spanish, light and dark modes",
+    ],
+    stack: ["React Native", "Expo", "TypeScript", "Stripe"],
+    links: [
+      {
+        title: "App Store",
+        href: "https://apps.apple.com/us/app/ecm-central/id6746174660",
+      },
+      {
+        title: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.ecmcentral.ecmmobile",
+      },
+    ],
+  },
+  {
+    id: "graana",
+    name: "Graana.com",
+    letter: "G",
+    color: "#EF5350",
+    icon: "/icons/graana.png",
+    role: "Mobile Application Developer",
+    where: "Islamabad",
+    when: "Aug 2019 to Feb 2023",
+    description:
+      "Real estate apps for buying, renting and selling property in Pakistan.",
+    notification: "3+ apps shipped to both stores",
+    results: [
+      "3+ apps shipped to both stores",
+      "Data loading 30% faster after reworking the API layer",
+      "A shared component library that cut development time by 40%",
+    ],
+    stack: ["React Native", "Expo", "TypeScript", "Redux", "React Native Maps"],
+    links: [
+      {
+        title: "App Store",
+        href: "https://apps.apple.com/pk/app/graana-real-estate-portal/id1438849353",
+      },
+      {
+        title: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.graanaapp",
+      },
+    ],
+  },
+  {
+    id: "weather",
+    name: "Weather World",
+    letter: "W",
+    color: "#F4C21B",
+    ink: "#17181C",
+    role: "Solo project",
+    where: "Open source",
+    when: "MIT License",
+    description:
+      "A weather app that searches any city and shows the forecast for the next three days.",
+    notification: "Open source on GitHub",
+    results: [
+      "Open source on GitHub",
+      "Runs live in the browser through Appetize",
+    ],
+    stack: ["React Native", "Expo", "Redux Toolkit", "React Native Paper"],
+    links: [
+      {
+        title: "Try it in the browser",
+        href: "https://appetize.io/app/b_54wt3owegydw4jszwrdx5up22i",
+      },
+      {
+        title: "GitHub",
+        href: "https://github.com/theharisamjad/WeatherWorld",
+      },
+    ],
+  },
 ];
 
-export const contact = {
-  title: "Get in touch",
-  description:
-    "Please do not hesitate to reach out directly by email at info@theharisamjad.com or drop a text at +923336610199",
-  buttons: [
-    {
-      title: "Email Me",
-      link: "mailto:info@theharisamjad.com",
-      isPrimary: true,
-    },
+export const defaultProductId = "samu";
+
+export const about = {
+  paragraphs: [
+    "I'm a full-stack engineer based in Islamabad. Most of my work is React Native, and I usually own the backend behind the app too: the API, the database and the release pipeline.",
+    "Outpost POS is the clearest example. I built it alone, from the PostgreSQL schema to the thermal printer in the kitchen, and it now runs service at a restaurant in Islamabad.",
+    "I studied at UET Taxila and NUST. Away from the keyboard I play football and video games.",
   ],
+  skills: [
+    {
+      group: "Mobile",
+      items: [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Redux",
+        "Zustand",
+        "MMKV",
+        "Xamarin and .NET MAUI",
+      ],
+    },
+    { group: "Web", items: ["React", "Next.js", "Vite", "HTML", "CSS"] },
+    {
+      group: "Backend",
+      items: ["Node.js", "NestJS", "Express", "REST APIs", "Drizzle ORM"],
+    },
+    {
+      group: "Data and cloud",
+      items: [
+        "PostgreSQL",
+        "MongoDB",
+        "SQLite",
+        "Supabase",
+        "Firebase",
+        "AWS S3 and CloudFront",
+      ],
+    },
+    { group: "Quality", items: ["Jest", "Sentry", "Crashlytics", "EAS"] },
+  ],
+  education: [
+    { school: "UET Taxila", degree: "Bachelor's in Computer Engineering" },
+    { school: "NUST", degree: "Master's in Software Engineering" },
+  ],
+};
+
+export const contact = {
+  title: "Hiring a full-stack engineer, or need an app built?",
+  description:
+    "I'm looking for a senior remote role, and I take on contract builds for mobile apps and their backends. Email is the quickest way to reach me.",
 };
 
 // SEARCH ENGINE
 export const SEO = {
-  // 50 - 60 char
   name: "Haris Amjad",
-  title:
-    "Senior Software Engineer | Mobile Application Developer | React Native",
+  title: "Haris Amjad | Senior Full-Stack Engineer, React Native",
   description:
-    "Porfolio of Haris Amjad, a software engineer who creates cool and innovative cross platform mobile applications using react native & expo",
-  image: profile.src,
+    "Haris Amjad builds mobile apps and the backends behind them: React Native, Node.js, NestJS and PostgreSQL. 8+ years shipping for teams in Pakistan, the UAE, Nigeria, Chile and the US.",
   og_img: og_image.src,
   seo_img: google_seo_image.src,
   twitter_img: twitter_image.src,
-  url: "https://theharisamjad.com",
+  url: "https://www.theharisamjad.com",
 };
 
 export const links = {
-  image: profile.src,
-  title: "@harisamjad",
-  description:
-    "Senior Software Engineer | Mobile Application Developer | React Native | Xamarin",
+  title: "Haris Amjad",
+  description: "Senior full-stack engineer, React Native first.",
   cards: [
-    {
-      title: "My website",
-      link: "/",
-    },
-    {
-      title: "My GitHub",
-      link: "https://github.com/theharisamjad",
-    },
-    {
-      title: "My LinkedIn",
-      link: "https://www.linkedin.com/in/theharisamjad/",
-    },
+    { title: "Website", link: "/" },
+    { title: "Résumé", link: person.resume },
+    { title: "LinkedIn", link: person.linkedin },
+    { title: "GitHub", link: person.github },
+    { title: "Email", link: `mailto:${person.email}` },
   ],
 };

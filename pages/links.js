@@ -1,47 +1,40 @@
-import React, { Fragment } from "react";
 import Link from "next/link";
-import { Footer } from "../components/Footer";
-import { links, SEO } from "../config/config";
-import { Header } from "../components/Header";
+import { Seo } from "../components/Seo";
+import { links, person, SEO } from "../config/config";
 
-export default function Home() {
+export default function Links() {
   return (
-    <Fragment>
-      <Header seo={SEO} />
-      <div className="d-flex flex-column justify-content-between bg-secondary min-vh-100">
-        <div className="py-5 px-5 container text-center">
-          <img
-            className="img-fluid my-3 card-image"
-            width="150"
-            height="150"
-            src={links.image}
-            alt="profile of harisamjad"
-          />
-          <h3 className="mt-3">{links.title}</h3>
-          <p>{links.description}</p>
-          {links.cards.map((value, index) => (
-            <Button key={index} title={value.title} link={value.link} />
-          ))}
-        </div>
-        <Footer />
-      </div>
-    </Fragment>
-  );
-}
+    <>
+      <Seo seo={SEO} path="/links" title={`Links | ${person.name}`} />
 
-function Button({ title, link }) {
-  return (
-    <div className="row justify-content-center">
-      <div className="card card-work mx-sm-4 my-2" style={{ width: "20rem" }}>
-        <Link
-          className="text-primary py-3 px-3"
-          target={link === "/" ? "_self" : "_blank"}
-          rel="noreferrer"
-          href={link}
-        >
-          <h4 className="text-primary py-3 px-3">{title}</h4>
-        </Link>
-      </div>
-    </div>
+      <main className="links wrap">
+        <img
+          className="links__photo"
+          src={person.photo.src}
+          width={person.photo.width}
+          height={person.photo.height}
+          alt="Haris Amjad"
+        />
+        <h1 className="links__name">{links.title}</h1>
+        <p className="links__desc">{links.description}</p>
+        <ul className="links__list">
+          {links.cards.map((card) => {
+            const internal = card.link.startsWith("/");
+            return (
+              <li key={card.title}>
+                {internal ? (
+                  <Link href={card.link}>{card.title}</Link>
+                ) : (
+                  <a href={card.link} target="_blank" rel="noreferrer">
+                    {card.title}
+                  </a>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+        <p className="links__copy">© {person.copyrightYear} {person.name}</p>
+      </main>
+    </>
   );
 }
