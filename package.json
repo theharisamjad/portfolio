@@ -5,6 +5,9 @@
   "version": "0.2.0",
   "license": "MIT",
   "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
   "author": {
     "name": "Haris Amjad",
     "email": "harisamjad0525@gmail.com",
@@ -15,27 +18,26 @@
     "build": "next build",
     "dev": "next dev",
     "start": "next start",
-    "export": "next export",
-    "predeploy": "npm run build && npm run export && touch ./out/.nojekyll",
-    "lint": "next lint"
+    "predeploy": "npm run build && touch ./out/.nojekyll",
+    "lint": "eslint ."
   },
   "dependencies": {
-    "@fortawesome/fontawesome-svg-core": "^6.2.0",
-    "@fortawesome/free-brands-svg-icons": "^6.2.0",
-    "@fortawesome/free-solid-svg-icons": "^6.2.0",
-    "@fortawesome/react-fontawesome": "^0.2.0",
-    "@vercel/analytics": "^1.5.0",
-    "bootstrap": "^5.2.1",
-    "next": "^13.5.8",
+    "@fortawesome/fontawesome-svg-core": "^7.3.1",
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
+    "@fortawesome/free-solid-svg-icons": "^7.3.1",
+    "@fortawesome/react-fontawesome": "^3.5.0",
+    "@vercel/analytics": "^2.0.1",
+    "bootstrap": "^5.3.9",
+    "next": "^16.5.0",
     "next-sitemap": "^4.2.3",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "eslint": "8.23.1",
-    "eslint-config-next": "^13.5.8",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.0",
     "favicons": "^6.2.2",
-    "gh-pages": "^4.0.0",
-    "sass": "^1.54.9"
+    "gh-pages": "^6.3.0",
+    "sass": "^1.108.2"
   }
 }
