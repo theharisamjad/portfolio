@@ -444,9 +444,15 @@ export const contact = {
 // SEARCH ENGINE
 export const SEO = {
   name: "Haris Amjad",
-  title: "Haris Amjad | Senior Full-Stack Engineer, React Native",
+  title: "Haris Amjad | React Native App Developer: Build, Fix & Launch",
+  // Kept under ~155 characters so Google and chat previews show all of it.
   description:
-    "Haris Amjad takes apps from idea or AI draft to the App Store and Google Play. Senior React Native engineer offering a free App Check, fixed-price app rescue, app builds, websites that get found on Google and ChatGPT, and monthly care plans.",
+    "React Native developer for iOS and Android. I build apps, fix AI-built ones and launch them on the App Store and Google Play. Free App Check in 48 hours.",
+  // Shown by WhatsApp, LinkedIn and others above the title, and read aloud for the image.
+  site_name: "Haris Amjad",
+  og_img_alt:
+    "Haris Amjad: I take apps from idea or AI draft to the app stores. Free App Check.",
+  locale: "en_US",
   keywords: [
     "React Native developer",
     "React.js developer",
@@ -458,6 +464,8 @@ export const SEO = {
     "MVP app development",
     "website development",
     "AI search visibility",
+    "app developer for startups",
+    "App Store and Google Play launch",
     "full-stack engineer",
     "contract mobile developer",
     "remote React Native engineer",
