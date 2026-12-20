@@ -479,6 +479,8 @@ export const SEO = {
     "AI search visibility",
     "app developer for startups",
     "App Store and Google Play launch",
+    "App Store rejection fix",
+    "React Native bug fix",
     "full-stack engineer",
     "contract mobile developer",
     "remote React Native engineer",
