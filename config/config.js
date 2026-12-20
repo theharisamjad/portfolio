@@ -310,7 +310,7 @@ export const appCheckMailto =
 
 export const services = {
   title: "Ways to work with me",
-  lead: "Starting prices, so you can tell quickly if we're a fit. Before any paid work I send a one-page scope with a fixed price, and nothing starts until you agree to it.",
+  lead: "Starting prices, so you can tell quickly if we're a fit. Before any paid work I send a one-page scope with a fixed price, and nothing starts until you agree to it. Smaller jobs outside these packages are $30 to $35 an hour.",
   packages: [
     {
       id: "check",
@@ -322,11 +322,20 @@ export const services = {
       cta: "Send your link",
     },
     {
+      id: "fix",
+      name: "Quick Fix",
+      summary: "For one thing that's stopping you right now.",
+      includes: "One blocker fixed: a crash, an App Store or Google Play rejection, a broken deploy, login or payment.",
+      price: "From $149",
+      time: "2 to 3 days, fixed price",
+      cta: "Ask about this",
+    },
+    {
       id: "ship",
       name: "Ship-It Sprint",
       summary: "For an AI-built or half-finished app that isn't ready for real users.",
       includes: "Crash reporting and fixes, faster startup, a proper backend where it needs one, and the release on both stores.",
-      price: "From $2,500",
+      price: "From $1,200",
       time: "2 to 4 weeks",
       cta: "Ask about this",
     },
@@ -335,7 +344,7 @@ export const services = {
       name: "App Launch",
       summary: "For an idea that needs to become an app people can download.",
       includes: "iOS and Android app in React Native, backend, database and admin, with sign-in, payments and notifications if you need them.",
-      price: "From $8,000",
+      price: "From $4,000",
       time: "6 to 10 weeks",
       cta: "Ask about this",
     },
@@ -344,7 +353,7 @@ export const services = {
       name: "Business Website",
       summary: "For a business that needs a site customers can find and act on.",
       includes: "Fast on phones, written around what your customers search for, and set up for Google and AI assistants like ChatGPT.",
-      price: "From $1,500",
+      price: "From $600",
       time: "2 to 3 weeks",
       cta: "Ask about this",
     },
@@ -353,7 +362,7 @@ export const services = {
       name: "Care Plan",
       summary: "For an app or site that's live and needs someone looking after it.",
       includes: "Upgrades, crash monitoring and fixes, store releases and small changes each month.",
-      price: "From $600",
+      price: "From $300",
       time: "per month",
       cta: "Ask about this",
     },
@@ -365,6 +374,10 @@ export const services = {
 export const faq = {
   title: "Questions",
   items: [
+    {
+      q: "Why hire you when AI can build my app?",
+      a: "AI is great for a first version and gets you to a demo fast. Where it usually breaks is the last 20%: crashes on real devices, store rejections, payments and logins that fail with real users, security holes, and code nobody can safely change. I use AI too, which is why I can work faster and cheaper than an agency. What I add is years of shipping apps to the App Store and Google Play, so I know what will break before your users find it, and I'm accountable when something goes wrong.",
+    },
     {
       q: "Do you work with clients outside Pakistan?",
       a: "Yes. I've worked remotely with teams in the US, the UAE, Nigeria and Chile.",

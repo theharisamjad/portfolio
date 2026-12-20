@@ -791,7 +791,7 @@ button {
 
 .offer {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(210px, 2fr);
+  grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(240px, 2fr);
   gap: 32px;
   padding: 28px 12px;
   border-bottom: 1px solid var(--hairline);
@@ -821,7 +821,7 @@ button {
 .offer__price {
   @include condensed;
   white-space: nowrap;
-  font-size: clamp(36px, 1.6rem + 1.2vw, 48px);
+  font-size: clamp(32px, 1.4rem + 1vw, 44px);
 
   .offer--free & {
     color: var(--pine);
