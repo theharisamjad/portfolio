@@ -310,13 +310,15 @@ export const appCheckMailto =
 
 export const services = {
   title: "Ways to work with me",
-  lead: "Starting prices, so you can tell quickly if we're a fit. Before any paid work I send a one-page scope with a fixed price, and nothing starts until you agree to it. Smaller jobs outside these packages are $30 to $35 an hour.",
+  lead: "Starting prices, so you can tell quickly if we're a fit. Before any paid work I send a one-page scope with a fixed price, and nothing starts until you agree to it. Smaller jobs outside these packages are $25 to $30 an hour.",
   packages: [
     {
       id: "check",
       name: "Free App Check",
-      summary: "Send me your app or website. I send back the 5 things I'd fix first.",
-      includes: "Crashes, speed, store review risks, in priority order. No call needed.",
+      summary:
+        "Send me your app or website. I send back the 5 things I'd fix first.",
+      includes:
+        "Crashes, speed, store review risks, in priority order. No call needed.",
       price: "Free",
       time: "48 hours",
       cta: "Send your link",
@@ -325,7 +327,8 @@ export const services = {
       id: "fix",
       name: "Quick Fix",
       summary: "For one thing that's stopping you right now.",
-      includes: "One blocker fixed: a crash, an App Store or Google Play rejection, a broken deploy, login or payment.",
+      includes:
+        "One blocker fixed: a crash, an App Store or Google Play rejection, a broken deploy, login or payment.",
       price: "From $149",
       time: "2 to 3 days, fixed price",
       cta: "Ask about this",
@@ -333,8 +336,10 @@ export const services = {
     {
       id: "ship",
       name: "Ship-It Sprint",
-      summary: "For an AI-built or half-finished app that isn't ready for real users.",
-      includes: "Crash reporting and fixes, faster startup, a proper backend where it needs one, and the release on both stores.",
+      summary:
+        "For an AI-built or half-finished app that isn't ready for real users.",
+      includes:
+        "Crash reporting and fixes, faster startup, a proper backend where it needs one, and the release on both stores.",
       price: "From $1,200",
       time: "2 to 4 weeks",
       cta: "Ask about this",
@@ -343,7 +348,8 @@ export const services = {
       id: "launch",
       name: "App Launch",
       summary: "For an idea that needs to become an app people can download.",
-      includes: "iOS and Android app in React Native, backend, database and admin, with sign-in, payments and notifications if you need them.",
+      includes:
+        "iOS and Android app in React Native, backend, database and admin, with sign-in, payments and notifications if you need them.",
       price: "From $4,000",
       time: "6 to 10 weeks",
       cta: "Ask about this",
@@ -351,8 +357,10 @@ export const services = {
     {
       id: "website",
       name: "Business Website",
-      summary: "For a business that needs a site customers can find and act on.",
-      includes: "Fast on phones, written around what your customers search for, and set up for Google and AI assistants like ChatGPT.",
+      summary:
+        "For a business that needs a site customers can find and act on.",
+      includes:
+        "Fast on phones, written around what your customers search for, and set up for Google and AI assistants like ChatGPT.",
       price: "From $600",
       time: "2 to 3 weeks",
       cta: "Ask about this",
@@ -360,8 +368,10 @@ export const services = {
     {
       id: "care",
       name: "Care Plan",
-      summary: "For an app or site that's live and needs someone looking after it.",
-      includes: "Upgrades, crash monitoring and fixes, store releases and small changes each month.",
+      summary:
+        "For an app or site that's live and needs someone looking after it.",
+      includes:
+        "Upgrades, crash monitoring and fixes, store releases and small changes each month.",
       price: "From $300",
       time: "per month",
       cta: "Ask about this",
