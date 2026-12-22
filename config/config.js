@@ -305,6 +305,48 @@ export const rescue = {
   availability: "Open to remote and contract work",
 };
 
+/*
+ * Real LinkedIn recommendations, shown just before the prices.
+ * Each quote is an excerpt in the person's own words: shortened, never
+ * reworded. The first one is shown larger.
+ */
+export const testimonials = {
+  title: "Trusted by people I've worked with.",
+  lead: "From a client and engineers I've worked with, in their own words.",
+  source: "LinkedIn recommendation",
+  more: "See my recommendations on LinkedIn",
+  items: [
+    {
+      name: "Teofilo Homsany",
+      role: "Client",
+      company: "Sky Outsource Inc.",
+      quote:
+        "Haris has the necessary knowledge to take a project from the ground up and guide your project to the next level.",
+    },
+    {
+      name: "Usman Kazmi",
+      role: "Sr. Engineer",
+      company: "Fasset",
+      quote:
+        "Haris is a fantastic team player, always supportive and collaborative. He is an asset to any team and highly recommended for mobile development roles.",
+    },
+    {
+      name: "Fahad Ali",
+      role: "Principal Software Engineer",
+      company: "Graana.com",
+      quote:
+        "He brings a wealth of experience to the table, consistently demonstrating a deep understanding of mobile app development.",
+    },
+    {
+      name: "Fawad Shah",
+      role: "Senior Frontend Engineer",
+      company: "UWA",
+      quote:
+        "He possesses the rare ability to quickly grasp complex concepts and translate them into elegant, functional, and scalable solutions.",
+    },
+  ],
+};
+
 export const appCheckMailto =
   "mailto:info@theharisamjad.com?subject=Free%20App%20Check&body=App%20Store%20or%20Google%20Play%20link%2C%20or%20website%3A%0A%0AWhat%27s%20bothering%20you%20most%20about%20it%3A%0A";
 

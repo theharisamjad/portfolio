@@ -5,6 +5,7 @@ import { Phone } from "../components/Phone";
 import { ProductDetails } from "../components/ProductDetails";
 import { WorkTable } from "../components/WorkTable";
 import { Rescue } from "../components/Rescue";
+import { Testimonials } from "../components/Testimonials";
 import { Services } from "../components/Services";
 import { Faq } from "../components/Faq";
 import { About } from "../components/About";
@@ -107,6 +108,8 @@ export default function Home() {
         />
 
         <Rescue />
+
+        <Testimonials />
 
         <Services />
 
