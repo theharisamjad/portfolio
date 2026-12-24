@@ -53,7 +53,7 @@ const buildJsonLd = (seo, absolute, pageUrl, isHome) => {
       "@type": "Person",
       "@id": personId,
       name: person.name,
-      jobTitle: "Senior React Native and Full-Stack Engineer",
+      jobTitle: "Website and App Developer",
       description: seo.description,
       image: absolute(seo.seo_img),
       url: seo.url,
@@ -70,12 +70,12 @@ const buildJsonLd = (seo, absolute, pageUrl, isHome) => {
         name: e.school,
       })),
       knowsAbout: [
-        "React Native",
+        "Websites for small businesses",
+        "Online shops",
         "iOS app development",
         "Android app development",
         "Taking AI-built apps to production",
         "App Store and Google Play releases",
-        "Website development",
         "Search engine optimization",
         ...about.skills.flatMap((g) => g.items),
       ],
@@ -105,7 +105,12 @@ const buildJsonLd = (seo, absolute, pageUrl, isHome) => {
   return { "@context": "https://schema.org", "@graph": graph };
 };
 
-export const Seo = ({ seo, path = "/", title = seo.title }) => {
+export const Seo = ({
+  seo,
+  path = "/",
+  title = seo.title,
+  description = seo.description,
+}) => {
   const absolute = (p) => `${seo.url}${p}`;
   const pageUrl = absolute(path === "/" ? "/" : path);
   const image = absolute(seo.og_img);
@@ -115,7 +120,7 @@ export const Seo = ({ seo, path = "/", title = seo.title }) => {
     <Head>
       <title>{title}</title>
       <meta name="viewport" content="width=device-width, initial-scale=1" />
-      <meta name="description" content={seo.description} />
+      <meta name="description" content={description} />
       <meta name="author" content={person.name} />
       {seo.keywords && (
         <meta name="keywords" content={seo.keywords.join(", ")} />
@@ -133,7 +138,7 @@ export const Seo = ({ seo, path = "/", title = seo.title }) => {
       <meta property="og:type" content="website" />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:title" content={title} />
-      <meta property="og:description" content={seo.description} />
+      <meta property="og:description" content={description} />
       <meta property="og:image" content={image} />
       <meta property="og:image:secure_url" content={image} />
       <meta property="og:image:type" content="image/png" />
@@ -143,7 +148,7 @@ export const Seo = ({ seo, path = "/", title = seo.title }) => {
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
-      <meta name="twitter:description" content={seo.description} />
+      <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={absolute(seo.twitter_img)} />
       <meta name="twitter:image:alt" content={seo.og_img_alt} />
     </Head>

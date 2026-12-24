@@ -597,7 +597,7 @@ export const contact = {
 // SEARCH ENGINE
 export const SEO = {
   name: "Haris Amjad",
-  title: "Haris Amjad | Websites and Apps for Small Businesses",
+  title: "Website & App Developer for Small Businesses | Haris Amjad",
   // Kept under ~155 characters so Google and chat previews show all of it.
   description:
     "I build and fix websites and mobile apps for small businesses and startups. Fixed prices, and you work directly with me. Free check in 48 hours.",
@@ -607,25 +607,22 @@ export const SEO = {
     "Haris Amjad: Websites and apps built to win you customers.",
   locale: "en_US",
   keywords: [
-    "small business website",
     "website developer for small business",
-    "React Native developer",
-    "React.js developer",
-    "iOS and Android app developer",
-    "fix AI-built app",
-    "vibe-coded app to production",
-    "Cursor Lovable Bolt app fix",
-    "mobile app rescue",
-    "MVP app development",
-    "website development",
-    "AI search visibility",
+    "small business website",
+    "business website with online booking",
+    "online shop website",
+    "website redesign",
+    "website check",
+    "freelance web developer",
+    "app developer for small business",
     "app developer for startups",
-    "App Store and Google Play launch",
+    "iOS and Android app developer",
+    "React Native developer",
+    "MVP app development",
+    "fix AI-built app",
+    "Cursor Lovable Bolt app fix",
     "App Store rejection fix",
-    "React Native bug fix",
-    "full-stack engineer",
-    "contract mobile developer",
-    "remote React Native engineer",
+    "AI search visibility",
   ],
   og_img: og_image.src,
   seo_img: google_seo_image.src,
@@ -636,6 +633,8 @@ export const SEO = {
 export const links = {
   title: "Haris Amjad",
   description: person.tagline,
+  seoDescription:
+    "Links for Haris Amjad, website and app developer: website, LinkedIn, GitHub, résumé and email.",
   cards: [
     { title: "Website", link: "/" },
     { title: "Résumé", link: person.resume },

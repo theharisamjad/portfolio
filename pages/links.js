@@ -5,7 +5,12 @@ import { links, person, SEO } from "../config/config";
 export default function Links() {
   return (
     <>
-      <Seo seo={SEO} path="/links" title={`Links | ${person.name}`} />
+      <Seo
+        seo={SEO}
+        path="/links"
+        title={`Links | ${person.name}`}
+        description={links.seoDescription}
+      />
 
       <main className="links wrap">
         <img
