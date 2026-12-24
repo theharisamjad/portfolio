@@ -1,12 +1,12 @@
 import profile from "./profile.png";
-import pakpal_shot from "./pakpal.jpg";
+import ecm_shot from "./ecm.jpg";
 import og_image from "./og_image.png";
 import google_seo_image from "./seo_thumbnail_haris.png";
 
 export const person = {
   name: "Haris Amjad",
   copyrightYear: new Date().getFullYear(),
-  tagline: "Websites and apps for small businesses and startups",
+  tagline: "Mobile apps and websites for founders and small businesses",
   email: "info@theharisamjad.com",
   phone: "+92 333 6610199",
   phoneHref: "tel:+923336610199",
@@ -19,9 +19,9 @@ export const person = {
 };
 
 export const hero = {
-  lines: ["Websites and apps", "built to win", "you customers."],
-  lead: "I'm Haris. I find out what your customers want to know before they buy, then build or fix the website or app so they can book, order or ask for a quote. You work directly with me, at a fixed price agreed before we start.",
-  primary: "Get a free check of your site or app",
+  lines: ["Mobile apps", "built to win", "you customers."],
+  lead: "I'm Haris. I build, fix and launch iPhone and Android apps for founders and small businesses, from the first idea to both app stores. I build websites too. You work directly with me, at a fixed price agreed before we start.",
+  primary: "Get a free check of your app or site",
   secondary: "See prices",
 };
 
@@ -32,22 +32,18 @@ export const hero = {
 export const featured = {
   title: "Work that is live today",
   main: {
-    name: "Pakpal ChaiPatti",
-    where: "Online tea shop",
-    result: "A shop that helps customers choose, then order.",
-    text: "Customers can see every pack and price, find the right size by how many cups they drink a day, and add it to their cart. I built the website.",
-    image: pakpal_shot,
-    alt: "The Pakpal ChaiPatti website, with its menu, cart and Shop now button",
-    link: { title: "See it live", href: "https://pakpalchaipatti.com" },
+    name: "ECM Central",
+    where: "United States",
+    result: "From an idea to both app stores.",
+    text: "The app scans paper documents and sends them straight into a secure portal. I led the build, including fingerprint or face sign-in and payments.",
+    image: ecm_shot,
+    alt: "Three screens of the ECM Central app: sign-in, home and settings",
+    link: {
+      title: "See it on the App Store",
+      href: "https://apps.apple.com/us/app/ecm-central/id6746174660",
+    },
   },
   others: [
-    {
-      name: "ECM Central",
-      where: "United States",
-      icon: "/icons/ecm.png",
-      result: "From idea to both app stores.",
-      text: "The app scans paper documents and sends them straight into a secure portal. I led the build, including fingerprint or face sign-in and payments.",
-    },
     {
       name: "Outpost POS",
       where: "Restaurant in Islamabad",
@@ -61,6 +57,13 @@ export const featured = {
       icon: "/icons/fasset.png",
       result: "20% better customer retention.",
       text: "That was after the app redesign, along with 15% more downloads. I was a senior engineer on the app.",
+    },
+    {
+      name: "Pakpal ChaiPatti",
+      where: "Pakistan",
+      icon: "/icons/pakpal.png",
+      result: "A complete ecommerce store.",
+      text: "Product catalogue, cart, customer accounts and cash on delivery, plus a finder that suggests the right pack size. It is live at pakpalchaipatti.com.",
     },
   ],
 };
@@ -79,23 +82,33 @@ export const workIntro = {
  */
 export const products = [
   {
-    id: "pakpal",
-    name: "Pakpal",
-    letter: "P",
-    color: "#E1252B",
-    icon: "/icons/pakpal.png",
-    role: "Web developer",
-    where: "Pakistan",
-    when: "2026",
-    description: "An online shop for a tea brand, with black and green tea.",
-    notification: "Online shop live at pakpalchaipatti.com",
+    id: "ecm",
+    name: "ECM Central",
+    letter: "E",
+    color: "#22325E",
+    icon: "/icons/ecm.png",
+    role: "Lead Software Engineer (Mobile Apps), freelance",
+    where: "US, remote",
+    when: "Mar to Oct 2025",
+    description:
+      "A document scanning app that sends paper documents straight into a secure ECM Central portal.",
+    notification: "From idea to both app stores",
     results: [
-      "Every pack and price in one place, with a cart",
-      "A pack finder that suggests a size from how many cups you drink a day",
-      "Delivery, payment and returns questions answered on the homepage",
+      "Took it from idea to App Store and Google Play release",
+      "Sign-in with biometrics or OTP, and payment with Stripe or Apple Pay",
+      "English and Spanish, light and dark modes",
     ],
-    stack: ["Next.js", "React", "NestJS", "Supabase"],
-    links: [{ title: "Website", href: "https://pakpalchaipatti.com" }],
+    stack: ["React Native", "Expo", "TypeScript", "Stripe"],
+    links: [
+      {
+        title: "App Store",
+        href: "https://apps.apple.com/us/app/ecm-central/id6746174660",
+      },
+      {
+        title: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.ecmcentral.ecmmobile",
+      },
+    ],
   },
   {
     id: "samu",
@@ -138,33 +151,33 @@ export const products = [
     ],
   },
   {
-    id: "xenia",
-    name: "Xenia",
-    letter: "X",
-    color: "#320471",
-    ink: "#FFFFFF",
-    icon: "/icons/xenia.png",
-    role: "Senior Mobile Application Developer",
-    where: "US, remote",
-    when: "",
+    id: "fasset",
+    name: "Fasset",
+    letter: "F",
+    color: "#5CC98F",
+    ink: "#17181C",
+    icon: "/icons/fasset.png",
+    role: "Senior React Native Engineer",
+    where: "Dubai",
+    when: "Mar to Nov 2024",
     description:
-      "An operations app for deskless teams in hospitality, senior living and education: tasks, work orders, maintenance and team chat in one place.",
-    notification: "Shipped offline mode for frontline teams",
+      "A trading app for digital assets and tokenized real-world assets.",
+    notification: "Retention up 20% after the redesign",
     results: [
-      "Delivered the production app across multiple workspaces, with role-based access",
-      "Built offline mode so staff can keep working without a stable connection",
-      "Improved performance with leaner state management and better memory handling",
-      "Kept the codebase in TypeScript strict mode, with ESLint, Prettier and code review",
+      "1,000+ transactions a day at 95% uptime",
+      "Retention up 20% and downloads up 15% after the redesign",
+      "Onboarding task completion up 30%",
+      "App performance up 35%, with 50+ Jest tests",
     ],
-    stack: ["React Native", "TypeScript", "ESLint", "Prettier"],
+    stack: ["React Native", "Redux", "Jest"],
     links: [
       {
         title: "App Store",
-        href: "https://apps.apple.com/app/id1605760701",
+        href: "https://apps.apple.com/us/app/fasset-buy-digital-assets/id1599893605",
       },
       {
-        title: "Website",
-        href: "https://xenia.team",
+        title: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.fasset.cashapp",
       },
     ],
   },
@@ -200,33 +213,33 @@ export const products = [
     links: [{ title: "Website", href: "https://theoutpostcloud.com" }],
   },
   {
-    id: "fasset",
-    name: "Fasset",
-    letter: "F",
-    color: "#5CC98F",
-    ink: "#17181C",
-    icon: "/icons/fasset.png",
-    role: "Senior React Native Engineer",
-    where: "Dubai",
-    when: "Mar to Nov 2024",
+    id: "xenia",
+    name: "Xenia",
+    letter: "X",
+    color: "#320471",
+    ink: "#FFFFFF",
+    icon: "/icons/xenia.png",
+    role: "Senior Mobile Application Developer",
+    where: "US, remote",
+    when: "",
     description:
-      "A trading app for digital assets and tokenized real-world assets.",
-    notification: "Retention up 20% after the redesign",
+      "An operations app for deskless teams in hospitality, senior living and education: tasks, work orders, maintenance and team chat in one place.",
+    notification: "Shipped offline mode for frontline teams",
     results: [
-      "1,000+ transactions a day at 95% uptime",
-      "Retention up 20% and downloads up 15% after the redesign",
-      "Onboarding task completion up 30%",
-      "App performance up 35%, with 50+ Jest tests",
+      "Delivered the production app across multiple workspaces, with role-based access",
+      "Built offline mode so staff can keep working without a stable connection",
+      "Improved performance with leaner state management and better memory handling",
+      "Kept the codebase in TypeScript strict mode, with ESLint, Prettier and code review",
     ],
-    stack: ["React Native", "Redux", "Jest"],
+    stack: ["React Native", "TypeScript", "ESLint", "Prettier"],
     links: [
       {
         title: "App Store",
-        href: "https://apps.apple.com/us/app/fasset-buy-digital-assets/id1599893605",
+        href: "https://apps.apple.com/app/id1605760701",
       },
       {
-        title: "Google Play",
-        href: "https://play.google.com/store/apps/details?id=com.fasset.cashapp",
+        title: "Website",
+        href: "https://xenia.team",
       },
     ],
   },
@@ -249,35 +262,6 @@ export const products = [
     stack: ["React Native", "React", "AWS S3", "CloudFront"],
     // The store listings were taken down (both 404 as of Dec 2026).
     links: [],
-  },
-  {
-    id: "ecm",
-    name: "ECM Central",
-    letter: "E",
-    color: "#22325E",
-    icon: "/icons/ecm.png",
-    role: "Lead Software Engineer (Mobile Apps), freelance",
-    where: "US, remote",
-    when: "Mar to Oct 2025",
-    description:
-      "A document scanning app that sends paper documents straight into a secure ECM Central portal.",
-    notification: "From idea to both app stores",
-    results: [
-      "Took it from idea to App Store and Google Play release",
-      "Sign-in with biometrics or OTP, and payment with Stripe or Apple Pay",
-      "English and Spanish, light and dark modes",
-    ],
-    stack: ["React Native", "Expo", "TypeScript", "Stripe"],
-    links: [
-      {
-        title: "App Store",
-        href: "https://apps.apple.com/us/app/ecm-central/id6746174660",
-      },
-      {
-        title: "Google Play",
-        href: "https://play.google.com/store/apps/details?id=com.ecmcentral.ecmmobile",
-      },
-    ],
   },
   {
     id: "graana",
@@ -309,6 +293,25 @@ export const products = [
     ],
   },
   {
+    id: "pakpal",
+    name: "Pakpal",
+    letter: "P",
+    color: "#E1252B",
+    icon: "/icons/pakpal.png",
+    role: "Web developer",
+    where: "Pakistan",
+    when: "2026",
+    description: "A complete ecommerce store, from product catalogue to checkout.",
+    notification: "Ecommerce store live at pakpalchaipatti.com",
+    results: [
+      "Product catalogue with categories, sale prices and quick view",
+      "Cart, customer accounts and cash on delivery",
+      "A pack finder that suggests a size from how many cups you drink a day",
+    ],
+    stack: ["Next.js", "React", "NestJS", "Supabase"],
+    links: [{ title: "Website", href: "https://pakpalchaipatti.com" }],
+  },
+  {
     id: "weather",
     name: "Weather World",
     letter: "W",
@@ -338,7 +341,7 @@ export const products = [
   },
 ];
 
-export const defaultProductId = "pakpal";
+export const defaultProductId = "ecm";
 
 // The "AI-built app to production" service, shown between Work and About.
 export const rescue = {
@@ -415,35 +418,14 @@ export const services = {
   packages: [
     {
       id: "check",
-      name: "Free Website or App Check",
+      name: "Free App or Website Check",
       summary:
-        "Send me your link. I'll send back the 5 things I'd fix first to get you more calls, bookings or sales.",
+        "Send me your link. I'll send back the 5 things I'd fix first to win you more users and customers.",
       includes:
         "In priority order, with no call needed. The list is yours to keep.",
       price: "Free",
       time: "48 hours",
       cta: "Send your link",
-    },
-    {
-      id: "website",
-      name: "Business Website",
-      summary:
-        "For a business whose website doesn't bring in enough enquiries.",
-      includes:
-        "Written around what your customers ask before they buy, fast on phones, with a clear way to book, order or get a quote. Set up for Google and AI assistants like ChatGPT.",
-      price: "From $600",
-      time: "2 to 3 weeks",
-      cta: "Ask about this",
-    },
-    {
-      id: "fix",
-      name: "Quick Fix",
-      summary: "For one thing that is costing you customers now, such as a login, a payment or a crash.",
-      includes:
-        "One problem fixed on your website or app, including App Store and Google Play rejections.",
-      price: "From $149",
-      time: "2 to 3 days, fixed price",
-      cta: "Ask about this",
     },
     {
       id: "launch",
@@ -467,6 +449,27 @@ export const services = {
       cta: "Ask about this",
     },
     {
+      id: "fix",
+      name: "Quick Fix",
+      summary: "For one thing that is costing you customers now, such as a login, a payment or a crash.",
+      includes:
+        "One problem fixed in your app or on your website, including App Store and Google Play rejections.",
+      price: "From $149",
+      time: "2 to 3 days, fixed price",
+      cta: "Ask about this",
+    },
+    {
+      id: "website",
+      name: "Business Website",
+      summary:
+        "For a business whose website doesn't bring in enough enquiries.",
+      includes:
+        "Written around what your customers ask before they buy, fast on phones, with a clear way to book, order or get a quote. Set up for Google and AI assistants like ChatGPT.",
+      price: "From $600",
+      time: "2 to 3 weeks",
+      cta: "Ask about this",
+    },
+    {
       id: "care",
       name: "Care Plan",
       summary:
@@ -486,7 +489,7 @@ export const faq = {
   title: "Questions",
   items: [
     {
-      q: "Why hire you when AI can build my website or app?",
+      q: "Why hire you when AI can build my app or website?",
       a: "AI is great for a first version and gets you to a demo fast. Where it usually breaks is the last 20%: crashes on real devices, store rejections, payments and logins that fail with real users, security holes, and code nobody can safely change. I use AI too, which is why I can work faster and cheaper than an agency. What I add is years of shipping apps to the App Store and Google Play, so I know what will break before your users find it, and I'm accountable when something goes wrong.",
     },
     {
@@ -518,7 +521,7 @@ export const faq = {
 
 export const about = {
   paragraphs: [
-    "I'm Haris, a software engineer in Islamabad with more than 8 years of experience. I've worked with teams in the US, the UAE, Nigeria, Chile and Pakistan.",
+    "I'm Haris, a mobile app developer in Islamabad with more than 8 years of experience. I build websites too. I've worked with teams in the US, the UAE, Nigeria, Chile and Pakistan.",
     "When you hire me, I do the work myself, so you always talk to the person building it. The code and accounts stay in your name.",
   ],
   // Read by search engines only (see Seo.js); the résumé lists them for people.
@@ -560,7 +563,7 @@ export const about = {
 };
 
 export const contact = {
-  title: "Want more from your website or app?",
+  title: "Want more from your app or website?",
   description:
     "Send me the link for a free check, or tell me about your idea. For a check, I'll reply within 48 hours with the 5 things I'd fix first.",
   whatsapp: "Message me on WhatsApp",
@@ -569,15 +572,15 @@ export const contact = {
     // What the form asks for each package, by package name. `detail` picks a
     // field from `fields` below. Each `prefix` starts a line in the message.
     questions: {
-      "Free Website or App Check": {
+      "Free App or Website Check": {
         label: "What should I look at first?",
         prefix: "Please look at",
         options: [
-          "Getting more calls",
-          "Getting more bookings",
+          "Crashes and bugs",
+          "Speed on phones",
+          "Getting more sign-ups",
           "Getting more sales",
           "Showing up on Google",
-          "Speed on phones",
         ],
         detail: "link",
       },
@@ -646,9 +649,9 @@ export const contact = {
     },
     fields: {
       link: {
-        label: "Your website or app link",
-        placeholder: "yourbusiness.com",
-        prefix: "My website or app",
+        label: "Your app or website link",
+        placeholder: "App store link or yourbusiness.com",
+        prefix: "My app or website",
       },
       currentSite: {
         label: "Your current website, if any",
@@ -677,32 +680,32 @@ export const contact = {
 // SEARCH ENGINE
 export const SEO = {
   name: "Haris Amjad",
-  title: "Website & App Developer for Small Businesses | Haris Amjad",
+  title: "Mobile App Developer for Founders | Haris Amjad",
   // Kept under ~155 characters so Google and chat previews show all of it.
   description:
-    "I build and fix websites and mobile apps for small businesses and startups. Fixed prices, and you work directly with me. Free check in 48 hours.",
+    "I build, fix and launch iPhone and Android apps for founders and small businesses. Websites too. Fixed prices, and you work directly with me.",
   // Shown by WhatsApp, LinkedIn and others above the title, and read aloud for the image.
   site_name: "Haris Amjad",
   og_img_alt:
-    "Haris Amjad: Websites and apps built to win you customers.",
+    "Haris Amjad: Mobile apps built to win you customers.",
   locale: "en_US",
   keywords: [
-    "website developer for small business",
-    "small business website",
-    "business website with online booking",
-    "online shop website",
-    "website redesign",
-    "website check",
-    "freelance web developer",
-    "app developer for small business",
+    "mobile app developer",
     "app developer for startups",
-    "iOS and Android app developer",
+    "app developer for founders",
+    "freelance app developer",
     "React Native developer",
+    "iOS and Android app developer",
     "MVP app development",
     "fix AI-built app",
     "Cursor Lovable Bolt app fix",
     "App Store rejection fix",
-    "AI search visibility",
+    "app crash fix",
+    "app developer for small business",
+    "small business website",
+    "online store developer",
+    "ecommerce website",
+    "Next.js developer",
   ],
   og_img: og_image.src,
   seo_img: google_seo_image.src,
@@ -714,7 +717,7 @@ export const links = {
   title: "Haris Amjad",
   description: person.tagline,
   seoDescription:
-    "Links for Haris Amjad, website and app developer: website, LinkedIn, GitHub, résumé and email.",
+    "Links for Haris Amjad, mobile app developer: website, LinkedIn, GitHub, résumé and email.",
   cards: [
     { title: "Website", link: "/" },
     { title: "Résumé", link: person.resume },
