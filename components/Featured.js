@@ -13,35 +13,37 @@ export const Featured = () => {
         {featured.title}
       </h2>
 
-      <article className="feature">
-        <img
-          className="feature__shot"
-          src={main.image.src}
-          width={main.image.width}
-          height={main.image.height}
-          alt={main.alt}
-          loading="lazy"
-        />
-        <div>
-          <p className="feature__meta">
-            <strong>{main.name}</strong> · {main.where}
-          </p>
-          <h3 className="feature__result feature__result--main">
-            {main.result}
-          </h3>
-          <p className="feature__text">{main.text}</p>
-          <p className="feature__link">
-            <a
-              className="text-link"
-              href={main.link.href}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {main.link.title}
-            </a>
-          </p>
-        </div>
-      </article>
+      {main.map((item) => (
+        <article key={item.name} className="feature">
+          <img
+            className="feature__shot"
+            src={item.image.src}
+            width={item.image.width}
+            height={item.image.height}
+            alt={item.alt}
+            loading="lazy"
+          />
+          <div>
+            <p className="feature__meta">
+              {item.kind} · <strong>{item.name}</strong> · {item.where}
+            </p>
+            <h3 className="feature__result feature__result--main">
+              {item.result}
+            </h3>
+            <p className="feature__text">{item.text}</p>
+            <p className="feature__link">
+              <a
+                className="text-link"
+                href={item.link.href}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {item.link.title}
+              </a>
+            </p>
+          </div>
+        </article>
+      ))}
 
       <ul className="feature-grid">
         {others.map((item) => (

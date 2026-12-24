@@ -298,6 +298,10 @@ button {
   margin-top: 40px;
 }
 
+.feature + .feature {
+  margin-top: 56px;
+}
+
 .feature__shot {
   width: 100%;
   border: 1px solid var(--hairline);
@@ -975,8 +979,17 @@ button {
   color: var(--grey);
 }
 
-.offers {
+.offer-group {
   margin-top: 40px;
+}
+
+.offer-group__title {
+  @include condensed;
+  font-size: clamp(28px, 1.3rem + 0.8vw, 36px);
+}
+
+.offers {
+  margin-top: 12px;
   border-top: 1px solid var(--ink);
 }
 
@@ -993,6 +1006,7 @@ button {
 }
 
 .offer__name {
+  margin: 0;
   font-size: 22px;
   font-weight: 700;
 }
