@@ -19,32 +19,6 @@ export const About = () => (
             {text}
           </p>
         ))}
-
-        <dl className="skills">
-          {about.skills.map((group) => (
-            <div key={group.group} className="skills__row">
-              <dt>{group.group}</dt>
-              <dd>{group.items.join(", ")}</dd>
-            </div>
-          ))}
-          <div className="skills__row">
-            <dt>Education</dt>
-            <dd>
-              {about.education
-                .map((e) => (e.degree ? `${e.degree}, ${e.school}` : e.school))
-                .join("; ")}
-            </dd>
-          </div>
-        </dl>
-
-        <a
-          className="text-link"
-          href={person.resume}
-          target="_blank"
-          rel="noreferrer"
-        >
-          View résumé
-        </a>
       </div>
     </div>
   </section>

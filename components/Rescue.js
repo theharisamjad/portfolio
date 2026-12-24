@@ -1,4 +1,4 @@
-import { appCheckMailto, rescue } from "../config/config";
+import { rescue } from "../config/config";
 
 const Column = ({ side, data }) => (
   <div className={`rescue__col rescue__col--${side}`}>
@@ -40,8 +40,8 @@ export const Rescue = () => (
         <span className="rescue__dot" aria-hidden="true" />
         {rescue.availability}
       </p>
-      <a className="button" href={appCheckMailto}>
-        Get a free App Check
+      <a className="button" href="#contact">
+        Get a free check
       </a>
     </div>
   </section>

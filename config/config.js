@@ -1,14 +1,16 @@
 import profile from "./profile.png";
+import pakpal_shot from "./pakpal.jpg";
 import og_image from "./og_image.png";
 import google_seo_image from "./seo_thumbnail_haris.png";
 
 export const person = {
   name: "Haris Amjad",
   copyrightYear: new Date().getFullYear(),
-  location: "Islamabad, open to remote and contract work",
+  tagline: "Websites and apps for small businesses and startups",
   email: "info@theharisamjad.com",
   phone: "+92 333 6610199",
   phoneHref: "tel:+923336610199",
+  whatsapp: "https://wa.me/923336610199",
   resume:
     "https://docs.google.com/document/d/1vpr6HTMBLcIuFqF2PzaKUOWN_jIo-WIEJA7SM6fETQo/edit?usp=sharing",
   linkedin: "https://www.linkedin.com/in/theharisamjad/",
@@ -17,15 +19,55 @@ export const person = {
 };
 
 export const hero = {
-  lines: ["I take apps from", "idea or AI draft", "to the app stores."],
-  lead: "Senior full-stack engineer, React Native first. I build the app and the backend behind it, and I've shipped for teams in the US, the UAE, Nigeria, Chile and Pakistan.",
-  primary: "Get a free App Check",
-  secondary: "See packages and prices",
+  lines: ["Websites and apps", "built to win", "you customers."],
+  lead: "I'm Haris. I find out what your customers want to know before they buy, then build or fix the website or app so they can book, order or ask for a quote. You work directly with me, at a fixed price agreed before we start.",
+  primary: "Get a free check of your site or app",
+  secondary: "See prices",
+};
+
+/*
+ * Results in plain words, for business owners. The first one is shown large
+ * with a screenshot; `icon` is used for the rest. The full list is `products`.
+ */
+export const featured = {
+  title: "Work that is live today",
+  main: {
+    name: "Pakpal ChaiPatti",
+    where: "Online tea shop",
+    result: "A shop that helps customers choose, then order.",
+    text: "Customers can see every pack and price, find the right size by how many cups they drink a day, and add it to their cart. I built the website.",
+    image: pakpal_shot,
+    alt: "The Pakpal ChaiPatti website, with its menu, cart and Shop now button",
+    link: { title: "See it live", href: "https://pakpalchaipatti.com" },
+  },
+  others: [
+    {
+      name: "ECM Central",
+      where: "United States",
+      icon: "/icons/ecm.png",
+      result: "From idea to both app stores.",
+      text: "The app scans paper documents and sends them straight into a secure portal. I led the build, including fingerprint or face sign-in and payments.",
+    },
+    {
+      name: "Outpost POS",
+      where: "Restaurant in Islamabad",
+      icon: "/icons/outpost.svg",
+      result: "One app runs the whole restaurant.",
+      text: "Orders, kitchen tickets, stock, staff and tax bills in one place, and it keeps working when the internet drops. I built it alone, and it is live at Chicon restaurant.",
+    },
+    {
+      name: "Fasset",
+      where: "Dubai",
+      icon: "/icons/fasset.png",
+      result: "20% better customer retention.",
+      text: "That was after the app redesign, along with 15% more downloads. I was a senior engineer on the app.",
+    },
+  ],
 };
 
 export const workIntro = {
   title:
-    "12+ apps shipped. Here are a few, from a Dubai trading app to a restaurant POS running in Islamabad.",
+    "12+ apps shipped. Here is more of my work, from a Dubai trading app to a restaurant POS running in Islamabad.",
   hint: "Tap an icon to see what I did and what changed.",
 };
 
@@ -36,6 +78,25 @@ export const workIntro = {
  * letter tile in `color` is drawn.
  */
 export const products = [
+  {
+    id: "pakpal",
+    name: "Pakpal",
+    letter: "P",
+    color: "#E1252B",
+    icon: "/icons/pakpal.png",
+    role: "Web developer",
+    where: "Pakistan",
+    when: "2026",
+    description: "An online shop for a tea brand, with black and green tea.",
+    notification: "Online shop live at pakpalchaipatti.com",
+    results: [
+      "Every pack and price in one place, with a cart",
+      "A pack finder that suggests a size from how many cups you drink a day",
+      "Delivery, payment and returns questions answered on the homepage",
+    ],
+    stack: ["Next.js", "React", "NestJS", "Supabase"],
+    links: [{ title: "Website", href: "https://pakpalchaipatti.com" }],
+  },
   {
     id: "samu",
     name: "SAMU",
@@ -48,7 +109,7 @@ export const products = [
     when: "Dec 2025 to Oct 2026",
     description:
       "A delivery app in Abuja for food, groceries, pharmacy items and parcels from places nearby.",
-    notification: "Upgraded to React Native 0.84 and the New Architecture",
+    notification: "Removed startup crashes and built live order tracking and payments",
     results: [
       "Led a 4-phase upgrade from React Native 0.72 to 0.84, ending on the New Architecture",
       "Moved storage from AsyncStorage to MMKV for about 10x faster reads and writes",
@@ -277,7 +338,7 @@ export const products = [
   },
 ];
 
-export const defaultProductId = "samu";
+export const defaultProductId = "pakpal";
 
 // The "AI-built app to production" service, shown between Work and About.
 export const rescue = {
@@ -306,23 +367,24 @@ export const rescue = {
 };
 
 /*
- * Real LinkedIn recommendations, shown just before the prices.
- * Each quote is an excerpt in the person's own words: shortened, never
- * reworded. The first one is shown larger.
+ * Real LinkedIn recommendations. Each quote is an excerpt in the person's
+ * own words: shortened, never reworded. The client's quote is shown under the
+ * featured work; the engineers' quotes have their own section.
  */
+export const clientQuote = {
+  name: "Teofilo Homsany",
+  role: "Client",
+  company: "Sky Outsource Inc.",
+  quote:
+    "Haris has the necessary knowledge to take a project from the ground up and guide your project to the next level.",
+};
+
 export const testimonials = {
   title: "Trusted by people I've worked with.",
-  lead: "From a client and engineers I've worked with, in their own words.",
+  lead: "From engineers I've worked with, in their own words.",
   source: "LinkedIn recommendation",
   more: "See my recommendations on LinkedIn",
   items: [
-    {
-      name: "Teofilo Homsany",
-      role: "Client",
-      company: "Sky Outsource Inc.",
-      quote:
-        "Haris has the necessary knowledge to take a project from the ground up and guide your project to the next level.",
-    },
     {
       name: "Usman Kazmi",
       role: "Sr. Engineer",
@@ -347,43 +409,40 @@ export const testimonials = {
   ],
 };
 
-export const appCheckMailto =
-  "mailto:info@theharisamjad.com?subject=Free%20App%20Check&body=App%20Store%20or%20Google%20Play%20link%2C%20or%20website%3A%0A%0AWhat%27s%20bothering%20you%20most%20about%20it%3A%0A";
-
 export const services = {
   title: "Ways to work with me",
   lead: "Starting prices, so you can tell quickly if we're a fit. Before any paid work I send a one-page scope with a fixed price, and nothing starts until you agree to it. Smaller jobs outside these packages are $25 to $30 an hour.",
   packages: [
     {
       id: "check",
-      name: "Free App Check",
+      name: "Free Website or App Check",
       summary:
-        "Send me your app or website. I send back the 5 things I'd fix first.",
+        "Send me your link. I'll send back the 5 things I'd fix first to get you more calls, bookings or sales.",
       includes:
-        "Crashes, speed, store review risks, in priority order. No call needed.",
+        "In priority order, with no call needed. The list is yours to keep.",
       price: "Free",
       time: "48 hours",
       cta: "Send your link",
     },
     {
-      id: "fix",
-      name: "Quick Fix",
-      summary: "For one thing that's stopping you right now.",
+      id: "website",
+      name: "Business Website",
+      summary:
+        "For a business whose website doesn't bring in enough enquiries.",
       includes:
-        "One blocker fixed: a crash, an App Store or Google Play rejection, a broken deploy, login or payment.",
-      price: "From $149",
-      time: "2 to 3 days, fixed price",
+        "Written around what your customers ask before they buy, fast on phones, with a clear way to book, order or get a quote. Set up for Google and AI assistants like ChatGPT.",
+      price: "From $600",
+      time: "2 to 3 weeks",
       cta: "Ask about this",
     },
     {
-      id: "ship",
-      name: "Ship-It Sprint",
-      summary:
-        "For an AI-built or half-finished app that isn't ready for real users.",
+      id: "fix",
+      name: "Quick Fix",
+      summary: "For one thing that is costing you customers now, such as a login, a payment or a crash.",
       includes:
-        "Crash reporting and fixes, faster startup, a proper backend where it needs one, and the release on both stores.",
-      price: "From $1,200",
-      time: "2 to 4 weeks",
+        "One problem fixed on your website or app, including App Store and Google Play rejections.",
+      price: "From $149",
+      time: "2 to 3 days, fixed price",
       cta: "Ask about this",
     },
     {
@@ -397,14 +456,14 @@ export const services = {
       cta: "Ask about this",
     },
     {
-      id: "website",
-      name: "Business Website",
+      id: "ship",
+      name: "Ship-It Sprint",
       summary:
-        "For a business that needs a site customers can find and act on.",
+        "For an AI-built or half-finished app that isn't ready for real users.",
       includes:
-        "Fast on phones, written around what your customers search for, and set up for Google and AI assistants like ChatGPT.",
-      price: "From $600",
-      time: "2 to 3 weeks",
+        "Crash reporting and fixes, faster startup, a proper backend where it needs one, and the release on both stores.",
+      price: "From $1,200",
+      time: "2 to 4 weeks",
       cta: "Ask about this",
     },
     {
@@ -427,12 +486,12 @@ export const faq = {
   title: "Questions",
   items: [
     {
-      q: "Why hire you when AI can build my app?",
+      q: "Why hire you when AI can build my website or app?",
       a: "AI is great for a first version and gets you to a demo fast. Where it usually breaks is the last 20%: crashes on real devices, store rejections, payments and logins that fail with real users, security holes, and code nobody can safely change. I use AI too, which is why I can work faster and cheaper than an agency. What I add is years of shipping apps to the App Store and Google Play, so I know what will break before your users find it, and I'm accountable when something goes wrong.",
     },
     {
       q: "Do you work with clients outside Pakistan?",
-      a: "Yes. I've worked remotely with teams in the US, the UAE, Nigeria and Chile.",
+      a: "Yes. I've worked with teams in the US, the UAE, Nigeria and Chile.",
     },
     {
       q: "Will I work with you directly?",
@@ -451,7 +510,7 @@ export const faq = {
       a: "Projects are paid in milestones, starting with a deposit. Care Plans are paid monthly.",
     },
     {
-      q: "Is the App Check really free?",
+      q: "Is the free check really free?",
       a: "Yes. You get the list whether or not we work together, and you can hand it to any developer.",
     },
   ],
@@ -459,10 +518,10 @@ export const faq = {
 
 export const about = {
   paragraphs: [
-    "I'm a full-stack engineer based in Islamabad. Most of my work is React Native, and I usually own the backend behind the app too: the API, the database and the release pipeline.",
-    "Outpost POS is the clearest example. I built it alone, from the PostgreSQL schema to the thermal printer in the kitchen, and it now runs service at a restaurant in Islamabad.",
-    "I studied at UET Taxila and NUST. Away from the keyboard I play football and video games.",
+    "I'm Haris, a software engineer in Islamabad with more than 8 years of experience. I've worked with teams in the US, the UAE, Nigeria, Chile and Pakistan.",
+    "When you hire me, I do the work myself, so you always talk to the person building it. The code and accounts stay in your name.",
   ],
+  // Read by search engines only (see Seo.js); the résumé lists them for people.
   skills: [
     {
       group: "Mobile",
@@ -501,24 +560,55 @@ export const about = {
 };
 
 export const contact = {
-  title: "Need an app built, fixed or found?",
+  title: "Want more from your website or app?",
   description:
-    "Send me your app or website for a free check, or tell me about your idea. I'm also open to senior remote and contract roles. Email is the quickest way to reach me.",
+    "Send me the link for a free check, or tell me about your idea. For a check, I'll reply within 48 hours with the 5 things I'd fix first.",
+  whatsapp: "Message me on WhatsApp",
+  form: {
+    title: "Tap to write your message",
+    goals: [
+      "More calls",
+      "More bookings",
+      "More sales",
+      "Fewer problems",
+    ],
+    // The second text field, by package name. `prefix` starts its line in the
+    // message.
+    details: {
+      default: {
+        label: "Your website or app link",
+        placeholder: "yourbusiness.com",
+        prefix: "My website or app",
+      },
+      "App Launch": {
+        label: "Your idea in one line",
+        placeholder: "An app that...",
+        prefix: "My idea",
+      },
+    },
+    // The site is a static export with no server, so the form writes the
+    // message and the visitor sends it from their own WhatsApp or email.
+    note: "This opens WhatsApp or your email with the message written for you. Press send there.",
+    viaWhatsapp: "Continue in WhatsApp",
+    viaEmail: "Continue in email",
+  },
 };
 
 // SEARCH ENGINE
 export const SEO = {
   name: "Haris Amjad",
-  title: "Haris Amjad | React Native App Developer: Build, Fix & Launch",
+  title: "Haris Amjad | Websites and Apps for Small Businesses",
   // Kept under ~155 characters so Google and chat previews show all of it.
   description:
-    "React Native developer for iOS and Android. I build apps, fix AI-built ones and launch them on the App Store and Google Play. Free App Check in 48 hours.",
+    "I build and fix websites and mobile apps for small businesses and startups. Fixed prices, and you work directly with me. Free check in 48 hours.",
   // Shown by WhatsApp, LinkedIn and others above the title, and read aloud for the image.
   site_name: "Haris Amjad",
   og_img_alt:
-    "Haris Amjad: I take apps from idea or AI draft to the app stores. Free App Check.",
+    "Haris Amjad: Websites and apps built to win you customers.",
   locale: "en_US",
   keywords: [
+    "small business website",
+    "website developer for small business",
     "React Native developer",
     "React.js developer",
     "iOS and Android app developer",
@@ -545,7 +635,7 @@ export const SEO = {
 
 export const links = {
   title: "Haris Amjad",
-  description: "Senior full-stack engineer, React Native first.",
+  description: person.tagline,
   cards: [
     { title: "Website", link: "/" },
     { title: "Résumé", link: person.resume },

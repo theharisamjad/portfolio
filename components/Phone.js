@@ -1,6 +1,6 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faEnvelope, faFileLines } from "@fortawesome/free-solid-svg-icons";
-import { faGithub, faLinkedinIn } from "@fortawesome/free-brands-svg-icons";
+import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { faGithub, faLinkedinIn, faWhatsapp } from "@fortawesome/free-brands-svg-icons";
 import { person } from "../config/config";
 
 export const AppTile = ({ product, size = "md" }) =>
@@ -23,9 +23,9 @@ export const AppTile = ({ product, size = "md" }) =>
 
 const dock = [
   { label: "Email", href: `mailto:${person.email}`, icon: faEnvelope },
+  { label: "WhatsApp", href: person.whatsapp, icon: faWhatsapp, external: true },
   { label: "LinkedIn", href: person.linkedin, icon: faLinkedinIn, external: true },
   { label: "GitHub", href: person.github, icon: faGithub, external: true },
-  { label: "Résumé", href: person.resume, icon: faFileLines, external: true },
 ];
 
 /*

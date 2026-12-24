@@ -8,26 +8,21 @@ export const SiteHeader = () => (
         <Link href="/" className="site-header__name">
           {person.name}
         </Link>
-        <span className="site-header__where">{person.location}</span>
+        <span className="site-header__where">{person.tagline}</span>
       </p>
       <nav aria-label="Main">
         <ul className="site-header__nav">
           <li>
-            <a href="#work">Work</a>
+            <a href="#results">Work</a>
           </li>
           <li>
             <a href="#services">Services</a>
           </li>
           <li>
-            <a href="#ai-apps">AI apps</a>
+            <a href="#ai-apps">Fix an AI-built app</a>
           </li>
           <li>
             <a href="#about">About</a>
-          </li>
-          <li>
-            <a href={person.resume} target="_blank" rel="noreferrer">
-              View résumé
-            </a>
           </li>
           <li>
             <a href="#contact">Contact</a>

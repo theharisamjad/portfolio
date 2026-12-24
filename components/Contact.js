@@ -1,16 +1,30 @@
 import { contact, person } from "../config/config";
+import { ContactForm } from "./ContactForm";
 
-export const Contact = () => (
+export const Contact = ({ topic, onTopic }) => (
   <footer id="contact" className="contact">
     <div className="wrap">
-      <h2 className="contact__title">{contact.title}</h2>
-      <p className="contact__text">{contact.description}</p>
-      <a className="contact__email" href={`mailto:${person.email}`}>
-        {person.email}
-      </a>
-      <a className="contact__phone" href={person.phoneHref}>
-        {person.phone}
-      </a>
+      <div className="contact__main">
+        <div>
+          <h2 className="contact__title">{contact.title}</h2>
+          <p className="contact__text">{contact.description}</p>
+          <a className="contact__email" href={`mailto:${person.email}`}>
+            {person.email}
+          </a>
+          <a className="contact__phone" href={person.phoneHref}>
+            {person.phone}
+          </a>
+          <a
+            className="contact__phone"
+            href={person.whatsapp}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {contact.whatsapp}
+          </a>
+        </div>
+        <ContactForm topic={topic} onTopic={onTopic} />
+      </div>
       <div className="contact__foot">
         <ul className="contact__links">
           <li>

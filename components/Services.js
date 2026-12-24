@@ -1,11 +1,7 @@
-import { appCheckMailto, person, services } from "../config/config";
+import { services } from "../config/config";
 
-const mailFor = (pkg) =>
-  pkg.id === "check"
-    ? appCheckMailto
-    : `mailto:${person.email}?subject=${encodeURIComponent(pkg.name)}`;
-
-export const Services = () => (
+// `onAsk` picks the package in the contact form the link jumps to.
+export const Services = ({ onAsk }) => (
   <section id="services" className="section wrap" aria-labelledby="services-title">
     <h2 id="services-title" className="section__title">
       {services.title}
@@ -26,7 +22,7 @@ export const Services = () => (
           <div className="offer__cost">
             <p className="offer__price">{pkg.price}</p>
             <p className="offer__time">{pkg.time}</p>
-            <a className="text-link" href={mailFor(pkg)}>
+            <a className="text-link" href="#contact" onClick={() => onAsk(pkg.name)}>
               {pkg.cta}
             </a>
           </div>
