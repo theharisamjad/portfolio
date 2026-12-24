@@ -20,6 +20,7 @@ export const person = {
 };
 
 export const hero = {
+  eyebrow: "Mobile app developer in Islamabad",
   lines: ["Apps and websites", "built to win", "you customers."],
   lead: "I'm Haris. I build iPhone and Android apps, websites and online stores for founders and small businesses, and I fix the ones that aren't working. You work directly with me, at a fixed price agreed before we start.",
   primary: "Get a free check of your app or site",

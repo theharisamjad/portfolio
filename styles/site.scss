@@ -244,6 +244,16 @@ button {
   }
 }
 
+.hero__eyebrow {
+  margin-bottom: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--grey);
+  animation: fade-up 0.7s var(--ease-out) both;
+}
+
 .hero__title {
   @include condensed;
   // 14vw keeps the longest line on one line on phones.

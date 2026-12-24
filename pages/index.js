@@ -1,4 +1,4 @@
-import React, { useCallback, useState } from "react";
+import React, { Fragment, useCallback, useState } from "react";
 import { Seo } from "../components/Seo";
 import { SiteHeader } from "../components/SiteHeader";
 import { Featured } from "../components/Featured";
@@ -54,11 +54,15 @@ export default function Home() {
 
       <main>
         <section className="hero wrap" aria-labelledby="hero-title">
+          <p className="hero__eyebrow">{hero.eyebrow}</p>
           <h1 id="hero-title" className="hero__title">
             {hero.lines.map((line, index) => (
-              <span key={line} className="hero__line">
-                <span style={{ "--i": index }}>{line}</span>
-              </span>
+              <Fragment key={line}>
+                {index > 0 && " "}
+                <span className="hero__line">
+                  <span style={{ "--i": index }}>{line}</span>
+                </span>
+              </Fragment>
             ))}
           </h1>
           <img
