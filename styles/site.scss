@@ -1214,6 +1214,11 @@ button {
   }
 }
 
+// Fades the new question in when a different package is picked.
+.form__group--swap {
+  animation: fade-up-short 0.3s var(--ease-out);
+}
+
 .form__row {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));

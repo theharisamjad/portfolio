@@ -566,24 +566,97 @@ export const contact = {
   whatsapp: "Message me on WhatsApp",
   form: {
     title: "Tap to write your message",
-    goals: [
-      "More calls",
-      "More bookings",
-      "More sales",
-      "Fewer problems",
-    ],
-    // The second text field, by package name. `prefix` starts its line in the
-    // message.
-    details: {
-      default: {
+    // What the form asks for each package, by package name. `detail` picks a
+    // field from `fields` below. Each `prefix` starts a line in the message.
+    questions: {
+      "Free Website or App Check": {
+        label: "What should I look at first?",
+        prefix: "Please look at",
+        options: [
+          "Getting more calls",
+          "Getting more bookings",
+          "Getting more sales",
+          "Showing up on Google",
+          "Speed on phones",
+        ],
+        detail: "link",
+      },
+      "Business Website": {
+        label: "What should your website do?",
+        prefix: "My website should",
+        options: [
+          "Bring in calls",
+          "Take bookings",
+          "Sell online",
+          "Give quotes",
+          "Show up on Google",
+        ],
+        detail: "currentSite",
+      },
+      "Quick Fix": {
+        label: "What is going wrong?",
+        prefix: "The problem",
+        options: [
+          "Login",
+          "Payments",
+          "Crashes",
+          "Slow loading",
+          "App store rejection",
+          "Something else",
+        ],
+        detail: "link",
+      },
+      "App Launch": {
+        label: "What will your app need?",
+        prefix: "It needs",
+        options: [
+          "Sign-in",
+          "Payments",
+          "Bookings",
+          "Notifications",
+          "Not sure yet",
+        ],
+        detail: "idea",
+      },
+      "Ship-It Sprint": {
+        label: "What is holding up your launch?",
+        prefix: "Holding it up",
+        options: [
+          "Crashes and bugs",
+          "Slow to open",
+          "No backend yet",
+          "Getting onto the stores",
+          "Not sure",
+        ],
+        detail: "app",
+      },
+      "Care Plan": {
+        label: "What do you want looked after?",
+        prefix: "Please look after",
+        options: ["Updates", "Crash fixes", "Store releases", "Small changes"],
+        detail: "link",
+      },
+    },
+    fields: {
+      link: {
         label: "Your website or app link",
         placeholder: "yourbusiness.com",
         prefix: "My website or app",
       },
-      "App Launch": {
+      currentSite: {
+        label: "Your current website, if any",
+        placeholder: "yourbusiness.com",
+        prefix: "My current website",
+      },
+      idea: {
         label: "Your idea in one line",
         placeholder: "An app that...",
         prefix: "My idea",
+      },
+      app: {
+        label: "What does your app do?",
+        placeholder: "It helps people...",
+        prefix: "My app",
       },
     },
     // The site is a static export with no server, so the form writes the

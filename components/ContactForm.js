@@ -3,37 +3,40 @@ import { contact, person, services } from "../config/config";
 
 const { form } = contact;
 
-const messageFrom = ({ name, detail, goals }, topic) => {
-  const question = form.details[topic] ?? form.details.default;
-
-  return [
+const messageFrom = ({ topic, name, question, picks, field, detail }) =>
+  [
     name.trim() ? `Hi Haris, I'm ${name.trim()}.` : "Hi Haris,",
     `I'm interested in: ${topic}`,
-    goals.length > 0 && `I'd like: ${goals.join(", ").toLowerCase()}`,
-    detail.trim() && `${question.prefix}: ${detail.trim()}`,
+    picks.length > 0 && `${question.prefix}: ${picks.join(", ")}`,
+    detail.trim() && `${field.prefix}: ${detail.trim()}`,
   ]
     .filter(Boolean)
     .join("\n");
-};
 
 /*
- * Tapping the choices writes the message in the preview. `topic` lives in the
- * page, so a package's link in the price list can pick it too.
+ * Tapping the choices writes the message in the preview, and the package picks
+ * which questions show. `topic` lives in the page, so a package's link in the
+ * price list can pick it too.
  */
 export const ContactForm = ({ topic, onTopic }) => {
-  const [values, setValues] = useState({ name: "", detail: "", goals: [] });
-  const question = form.details[topic] ?? form.details.default;
-  const message = messageFrom(values, topic);
+  const [name, setName] = useState("");
+  // Answers are kept per package and per field, so switching packages never
+  // carries over an answer to a different question, and switching back keeps it.
+  const [picksByTopic, setPicksByTopic] = useState({});
+  const [details, setDetails] = useState({});
 
-  const setText = (event) =>
-    setValues((v) => ({ ...v, [event.target.name]: event.target.value }));
+  const question = form.questions[topic];
+  const field = form.fields[question.detail];
+  const picks = picksByTopic[topic] ?? [];
+  const detail = details[question.detail] ?? "";
+  const message = messageFrom({ topic, name, question, picks, field, detail });
 
-  const toggleGoal = (goal) =>
-    setValues((v) => ({
-      ...v,
-      // Filtering the full list keeps the goals in the order shown.
-      goals: form.goals.filter((g) =>
-        g === goal ? !v.goals.includes(g) : v.goals.includes(g)
+  const togglePick = (option) =>
+    setPicksByTopic((all) => ({
+      ...all,
+      // Filtering the full list keeps the picks in the order shown.
+      [topic]: question.options.filter((o) =>
+        o === option ? !picks.includes(o) : picks.includes(o)
       ),
     }));
 
@@ -70,17 +73,17 @@ export const ContactForm = ({ topic, onTopic }) => {
         </div>
       </fieldset>
 
-      <fieldset className="form__group">
-        <legend>What would you like? Pick any.</legend>
+      <fieldset key={topic} className="form__group form__group--swap">
+        <legend>{question.label} Pick any.</legend>
         <div className="chips">
-          {form.goals.map((goal) => (
-            <label key={goal} className="chip">
+          {question.options.map((option) => (
+            <label key={option} className="chip">
               <input
                 type="checkbox"
-                checked={values.goals.includes(goal)}
-                onChange={() => toggleGoal(goal)}
+                checked={picks.includes(option)}
+                onChange={() => togglePick(option)}
               />
-              <span>{goal}</span>
+              <span>{option}</span>
             </label>
           ))}
         </div>
@@ -93,18 +96,23 @@ export const ContactForm = ({ topic, onTopic }) => {
             name="name"
             autoComplete="name"
             required
-            value={values.name}
-            onChange={setText}
+            value={name}
+            onChange={(event) => setName(event.target.value)}
           />
         </label>
 
         <label className="form__field">
-          {question.label}
+          {field.label}
           <input
             name="detail"
-            placeholder={question.placeholder}
-            value={values.detail}
-            onChange={setText}
+            placeholder={field.placeholder}
+            value={detail}
+            onChange={(event) =>
+              setDetails((all) => ({
+                ...all,
+                [question.detail]: event.target.value,
+              }))
+            }
           />
         </label>
       </div>
@@ -113,7 +121,7 @@ export const ContactForm = ({ topic, onTopic }) => {
         <p className="preview__label">Your message</p>
         {/* The key replays the pop when a choice changes, not on typing. */}
         <p
-          key={`${topic}|${values.goals.join()}`}
+          key={`${topic}|${picks.join()}`}
           className="preview__bubble"
         >
           {message}
