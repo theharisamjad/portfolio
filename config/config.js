@@ -604,6 +604,13 @@ export const contact = {
           "App store rejection",
           "Something else",
         ],
+        // Picking this option opens a box to describe it.
+        other: {
+          option: "Something else",
+          label: "What is the problem?",
+          placeholder: "Tell me what happens and when",
+          prefix: "Details",
+        },
         detail: "link",
       },
       "App Launch": {

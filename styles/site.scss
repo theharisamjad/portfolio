@@ -1185,7 +1185,8 @@ button {
   font-size: 15px;
   font-weight: 600;
 
-  input {
+  input,
+  textarea {
     width: 100%;
     min-height: 48px;
     padding: 0 12px;
@@ -1197,6 +1198,12 @@ button {
     font: inherit;
     font-size: 16px;
     font-weight: 400;
+  }
+
+  textarea {
+    padding-block: 10px;
+    line-height: 1.45;
+    resize: vertical;
   }
 }
 

@@ -3,11 +3,12 @@ import { contact, person, services } from "../config/config";
 
 const { form } = contact;
 
-const messageFrom = ({ topic, name, question, picks, field, detail }) =>
+const messageFrom = ({ topic, name, question, picks, other, field, detail }) =>
   [
     name.trim() ? `Hi Haris, I'm ${name.trim()}.` : "Hi Haris,",
     `I'm interested in: ${topic}`,
     picks.length > 0 && `${question.prefix}: ${picks.join(", ")}`,
+    other.trim() && `${question.other.prefix}: ${other.trim()}`,
     detail.trim() && `${field.prefix}: ${detail.trim()}`,
   ]
     .filter(Boolean)
@@ -24,12 +25,23 @@ export const ContactForm = ({ topic, onTopic }) => {
   // carries over an answer to a different question, and switching back keeps it.
   const [picksByTopic, setPicksByTopic] = useState({});
   const [details, setDetails] = useState({});
+  const [others, setOthers] = useState({});
 
   const question = form.questions[topic];
   const field = form.fields[question.detail];
   const picks = picksByTopic[topic] ?? [];
   const detail = details[question.detail] ?? "";
-  const message = messageFrom({ topic, name, question, picks, field, detail });
+  const showOther = picks.includes(question.other?.option);
+  const other = showOther ? others[topic] ?? "" : "";
+  const message = messageFrom({
+    topic,
+    name,
+    question,
+    picks,
+    other,
+    field,
+    detail,
+  });
 
   const togglePick = (option) =>
     setPicksByTopic((all) => ({
@@ -88,6 +100,22 @@ export const ContactForm = ({ topic, onTopic }) => {
           ))}
         </div>
       </fieldset>
+
+      {showOther && (
+        <label className="form__field form__group--swap">
+          {question.other.label}
+          <textarea
+            name="other"
+            rows={3}
+            required
+            placeholder={question.other.placeholder}
+            value={other}
+            onChange={(event) =>
+              setOthers((all) => ({ ...all, [topic]: event.target.value }))
+            }
+          />
+        </label>
+      )}
 
       <div className="form__row">
         <label className="form__field">
